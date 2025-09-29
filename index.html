@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrysnXSports Store</title>
+  <style>
+    body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #f5f5f5; color: #333; }
+    header { background: #000; color: #fff; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    nav a { color: #fff; margin-left: 1rem; text-decoration: none; font-weight: bold; }
+    .hero { text-align: center; padding: 4rem 2rem; background: linear-gradient(to right, #111, #333); color: #fff; }
+    .btn { display: inline-block; margin-top: 1rem; padding: 0.75rem 1.5rem; background: #ff4c4c; color: #fff; text-decoration: none; border-radius: 5px; }
+    .gallery { padding: 2rem; background: #fff; }
+    .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; }
+    .product { background: #eee; padding: 1rem; border-radius: 8px; text-align: center; }
+    #about, #contact { padding: 2rem; background: #f0f0f0; }
+    form { display: flex; flex-direction: column; gap: 1rem; max-width: 400px; margin: auto; }
+    input, textarea { padding: 0.75rem; border: 1px solid #ccc; border-radius: 5px; }
+    button { padding: 0.75rem; background: #000; color: #fff; border: none; border-radius: 5px; }
+    footer { text-align: center; padding: 1rem; background: #222; color: #aaa; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BrysnXSports</h1>
+    <nav>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Premium Logo Designs for Visionary Brands</h2>
+    <p>Explore high-class, custom sports logos and digital assets.</p>
+    <a href="shop.html" class="btn">Browse Collection</a>
+  </section>
+
+  <section id="products" class="gallery">
+    <h2>Featured Logos</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="logo1.jpg" alt="Logo 1" width="100%" />
+        <h3>Elite Falcon</h3>
+        <p>$49</p>
+      </div>
+      <div class="product">
+        <img src="logo2.jpg" alt="Logo 2" width="100%" />
+        <h3>Iron Panther</h3>
+        <p>$59</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About BrysnXSports</h2>
+    <p>BrysnXSports delivers premium logo designs that elevate brands. Each piece is crafted with clarity, strength, and style.</p>
+    <p><a href="about.html" class="btn">Learn More</a></p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Have a question or custom request?</p>
+    <p><a href="contact.html" class="btn">Get in Touch</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 BrysnXSports. All rights reserved.</p>
+  </footer>
+</body>
+</html>
